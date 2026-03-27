@@ -1,5 +1,5 @@
+
 # Oxford College Recommender
-#### Video Demo: <https://youtu.be/NLHgskqRwUs>
 #### Description:
 
 My final project for CS50's Introdruction to Programming with Python is Oxford College Recommender, focused on Postgraduate
